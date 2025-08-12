@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>About — Chandu Uppada</title>
+  <meta name="description" content="About Chandu Uppada — Web Developer Intern at Apex Planet." />
+  <link rel="icon" href="assets/icons/favicon.svg" />
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">Chandu<span class="accent">.</span></a>
+
+      <button id="navToggleAbout" class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+
+      <nav id="mainNavAbout" class="main-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="about.html" class="nav-link active">About</a></li>
+          <li><a href="projects.html" class="nav-link">Projects</a></li>
+          <li><a href="product.html" class="nav-link">Products</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button id="themeToggleAbout" class="btn icon" aria-pressed="false" title="Toggle theme">🌙</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main content -->
+  <main class="container">
+    <!-- Hero -->
+    <section class="about-hero">
+      <h1>About Me</h1>
+      <p>Hey! I’m <strong>Chandu Uppada</strong>, a passionate web developer intern at Apex Planet.  
+      I specialize in creating responsive, accessible, and high-performance websites using HTML, CSS, and JavaScript.  
+      This portfolio is the final project for my internship — built with modern best practices and interactive features.</p>
+      <p><a class="btn" href="resume.pdf" download>Download Resume</a></p>
+    </section>
+
+    <!-- Skills -->
+    <section class="skills-grid-section">
+      <h2>My Skills</h2>
+      <div class="skills-grid">
+        <span class="skill-badge">HTML5</span>
+        <span class="skill-badge">CSS3</span>
+        <span class="skill-badge">JavaScript (ES6+)</span>
+        <span class="skill-badge">Responsive Design</span>
+        <span class="skill-badge">Performance Optimization</span>
+        <span class="skill-badge">Git & Deployment</span>
+      </div>
+    </section>
+
+    <!-- Internship Highlights -->
+    <section class="highlights">
+      <h2>Internship Highlights</h2>
+      <ul class="bullets">
+        <li>Developed a fully responsive multi-page portfolio website.</li>
+        <li>Implemented interactive features: To-Do app, carousel, and API-based dynamic content.</li>
+        <li>Optimized assets for faster load times and better Lighthouse scores.</li>
+        <li>Ensured cross-browser compatibility and accessibility compliance.</li>
+      </ul>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="yearAbout"></span> Chandu Uppada — Built for Apex Planet</p>
+    </div>
+  </footer>
+
+  <script defer src="script.js"></script>
+</body>
+</html>

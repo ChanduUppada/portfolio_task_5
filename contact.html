@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Contact — Chandu Uppada</title>
+  <meta name="description" content="Contact page of Chandu Uppada — Apex Planet Final Portfolio." />
+  <link rel="icon" href="assets/icons/favicon.svg" />
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">Chandu<span class="accent">.</span></a>
+
+      <button id="navToggleContact" class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+
+      <nav id="mainNavContact" class="main-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+          <li><a href="projects.html" class="nav-link">Projects</a></li>
+          <li><a href="product.html" class="nav-link">Products</a></li>
+          <li><a href="contact.html" class="nav-link active">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button id="themeToggleContact" class="btn icon" aria-pressed="false" title="Toggle theme">🌙</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="container">
+    <section class="card">
+      <h1>Contact Me</h1>
+      <p>Got a question or want to work together? Send me a message below.</p>
+      <form id="form" novalidate>
+        <label>
+          <span>Name</span>
+          <input id="name" type="text" name="name" placeholder="Your name" required>
+        </label>
+
+        <label>
+          <span>Email</span>
+          <input id="email" type="email" name="email" placeholder="you@example.com" required>
+        </label>
+
+        <label>
+          <span>Message</span>
+          <textarea id="message" name="message" rows="5" placeholder="Your message..." required></textarea>
+        </label>
+
+        <div class="form-row">
+          <button type="submit" class="btn">Send</button>
+          <span id="formMsg" role="status" aria-live="polite"></span>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="yearContact"></span> Chandu Uppada — Built for Apex Planet</p>
+    </div>
+  </footer>
+
+  <script defer src="script.js"></script>
+</body>
+</html>

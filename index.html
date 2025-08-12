@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Home — Chandu Uppada</title>
+  <meta name="description" content="Portfolio homepage of Chandu Uppada — Apex Planet Final Task." />
+  <link rel="icon" href="assets/icons/favicon.svg" />
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">Chandu<span class="accent">.</span></a>
+
+      <button id="navToggleHome" class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+
+      <nav id="mainNavHome" class="main-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html" class="nav-link active">Home</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+          <li><a href="projects.html" class="nav-link">Projects</a></li>
+          <li><a href="product.html" class="nav-link">Products</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button id="themeToggleHome" class="btn icon" aria-pressed="false" title="Toggle theme">🌙</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero container">
+    <div class="hero-left">
+      <h1>Hi, I'm <span class="accent">Chandu Uppada</span></h1>
+      <p class="lead">Aspiring Web Developer & Designer</p>
+      <div class="cta-row">
+        <a href="projects.html" class="btn">View My Work</a>
+        <a href="contact.html" class="btn ghost">Get in Touch</a>
+      </div>
+      <div class="hero-stats">
+        <span>5+ Projects</span>
+        <span>2+ Years Learning</span>
+      </div>
+    </div>
+    <div class="illustration-card">
+      <img src="https://cdn.dribbble.com/users/1162077/screenshots/3848914/programmer.gif" 
+           alt="Web Developer Illustration" 
+           style="width:100%; border-radius: 8px;" 
+           loading="lazy">
+    </div>
+  </section>
+
+  <!-- Intro Section -->
+  <section class="container card" style="margin-top: 40px;">
+    <h2>Welcome to My Portfolio</h2>
+    <p>
+      I am a passionate web developer currently interning at Apex Planet. My focus is on creating 
+      visually appealing, user-friendly, and highly responsive websites. 
+      Explore my projects, check out the products section, and feel free to get in touch 
+      if you want to collaborate.
+    </p>
+  </section>
+
+  <!-- Quick Links -->
+  <section class="container" style="margin-top: 40px;">
+    <div class="cards-grid">
+      <a href="projects.html" class="card">
+        <h3>🚀 Projects</h3>
+        <p>Explore my latest works.</p>
+      </a>
+      <a href="product.html" class="card">
+        <h3>🛒 Products</h3>
+        <p>See product demos with interactive features.</p>
+      </a>
+      <a href="contact.html" class="card">
+        <h3>📩 Contact</h3>
+        <p>Reach out to work together.</p>
+      </a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="yearHome"></span> Chandu Uppada — Built for Apex Planet</p>
+    </div>
+  </footer>
+
+  <script defer src="script.js"></script>
+</body>
+</html>
